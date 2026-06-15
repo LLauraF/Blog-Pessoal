@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Blog · Sobre Mim</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <span class="nav-logo">✦ Meu Blog</span>
+    <a href="index.html">Home</a>
+    <a href="about.html">Sobre Mim</a>
+    <a href="curriculo.html">Currículo</a>
+    <a href="contact.html">Contato</a>
+    <a href="receitas.html">Receitas</a>
+    <div class="nav-controls">
+      <button class="btn-ctrl" id="btn-font-minus" title="Diminuir fonte">A−</button>
+      <button class="btn-ctrl" id="btn-font-plus"  title="Aumentar fonte">A+</button>
+      <button class="btn-ctrl" id="btn-dark"        title="Modo noturno">🌙</button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <section class="about-grid fade-up">
+      <img src="assets/Laura.jpeg" alt="Autora do Blog" class="about-img">
+
+      <div class="about-text">
+        <h2>Olá, eu sou Laura!</h2>
+        <p class="subtitle">Estudante de Ciência da Computação · UPF, Passo Fundo – RS</p>
+
+        <p>
+          Sou uma pessoa curiosa, prática e com vontade de aprender coisas novas de forma aplicada.
+          Demonstro interesse tanto por tecnologia — como programação em Python, Arduino e organização de sistemas —
+          quanto por escolhas do dia a dia, como eletrônicos e preferências pessoais.
+        </p>
+
+        <p>
+          Ao mesmo tempo, valorizo cultura e entretenimento, especialmente música, mostrando entusiasmo ao falar
+          sobre artistas e suas obras. Meu estilo é direto, mas aberto a explicações detalhadas, buscando não só
+          respostas prontas, mas também entender o processo por trás delas.
+        </p>
+
+        <p>
+          Fora da faculdade, gosto de montar playlists no Spotify, descobrir novos autores e livros,
+          experimentar receitas na cozinha. Este blog é um espaço onde esses mundos se encontram —
+          um diário digital aberto.
+        </p>
+
+        <p>
+          Se você quiser trocar ideias sobre tecnologia, livros ou comida boa, me manda uma
+          mensagem na página de <a href="contact.html">Contato</a>! ✦
+        </p>
+      </div>
+    </section>
+
+    <!-- Interesses -->
+    <section style="margin-top:3rem;">
+      <h2 class="section-title fade-up">Meus interesses</h2>
+      <div class="posts-grid">
+
+        <div class="post-card fade-up delay-1">
+          <span class="post-tag">📚</span>
+          <h3>Livros</h3>
+          <ol>
+            <li>Quem é você Alaska? - John Green</li>
+            <li>Sombra e Ossos - Leigh Bardugo</li>
+            <li>A Hipótese do Amor - Ali Hazelwood</li>
+            <li>Jogos Vorazes: A Esperança - Suzanne Collins</li>
+            <li>Orgulho e Preconceito - Jane Austen</li>
+          </ol>
+        </div>
+
+        <div class="post-card fade-up delay-2">
+          <span class="post-tag">🎵</span>
+          <h3>Música</h3>
+          <ul>
+            <li>The Albatross - Taylor Swift</li>
+            <li>Pyramids - Frank Ocean</li>
+            <li>Lover, You Should've Come Over - Jeff Buckley</li>
+            <li>Visions of Gideon - Sufjan Stevens</li>
+            <li>Voulez-Vous - Abba</li>
+          </ul>
+        </div>
+
+        <div class="post-card fade-up delay-3">
+          <span class="post-tag">🎬</span>
+          <h3>Filmes</h3>
+          <ul>
+            <li>A Sociedade dos Poetas Mortos</li>
+            <li>Diário de uma Paixão</li>
+            <li>Little Women</li>
+            <li>Mamma Mia</li>
+            <li>Cisne Negro</li>
+          </ul>
+        </div>
+
+        <div class="post-card fade-up">
+          <span class="post-tag">🕺</span>
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Dança</li>
+            <li>Leitura</li>
+            <li>Pintura</li>
+            <li>Culinária</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <h4 style="margin-top:2rem; margin-bottom:0.8rem; color:var(--muted); font-size:0.9rem; text-transform:uppercase; letter-spacing:0.07em;">Minha playlist no Spotify</h4>
+      <div class="spotify-wrap">
+        <iframe
+          style="border-radius:12px"
+          src="https://open.spotify.com/embed/playlist/35bFUqPEcMEjX59qMeYwT5?utm_source=generator"
+          width="100%"
+          height="200"
+          frameBorder="0"
+          allowfullscreen=""
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Feito com <span>♥</span> por Laura &nbsp;·&nbsp; 2026
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
